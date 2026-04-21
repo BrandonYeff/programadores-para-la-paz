@@ -1,0 +1,21 @@
+1. Buscar la información
+2. revisar la fuente
+3. confirmar la noticia en otras paginas confiables
+4. verificar la fecha de publicación
+5. analizar si el contenido es objetivo o tiene sesgos
+6. revisar quien es el autor o la institución que publica
+7. evaluar si la información aporta valor y es relevante
+8. Compartir la información de manera responsable
+
+
+
+>Inicio
+>LEER información
+>Revisar fuente
+>verificar en otras paginas
+>si la información es confiable Entonces
+>	Compartir información
+>si no
+>	no compartir
+>fin si
+>fin
